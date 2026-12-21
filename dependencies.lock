@@ -1,4 +1,16 @@
 dependencies:
+  alexpg05/tinykw:
+    component_hash: 8c8de7496f2f667d82050aade0a2c0fdac1713e7d6073ded2b8ee6f7cacf696a
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=6.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32s3
+    version: 1.1.9
   espressif/led_strip:
     component_hash: 027f68f2b57b0dca1d68dff6cc1139d9093825aa808c2bc3ca42bb2ce530fce9
     dependencies:
@@ -14,7 +26,8 @@ dependencies:
       type: idf
     version: 6.1.1
 direct_dependencies:
+- alexpg05/tinykw
 - espressif/led_strip
-manifest_hash: e6e5da832f17f5c300733dd47bb71ff6830edde29828a86a0745c1a7b3c67553
+manifest_hash: 21290c4c5fa725385167c43304de55fe4f516ba12e7b0aec72c7a3f0b67a328f
 target: esp32s3
 version: 3.0.0
