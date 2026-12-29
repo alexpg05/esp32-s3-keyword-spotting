@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository has moved to [tinykw/examples/esp32-s3](https://github.com/alexpg05/tinykw/tree/main/examples/esp32-s3).
+
 # ESP32-S3 Keyword Spotting
 
 ## Project Description
